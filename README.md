@@ -12,7 +12,7 @@ An Android recipe app built with Kotlin and Jetpack Compose that lets you search
 
 * Featured Top-Rated Recipes: Highlights top-rated recipes (rated 4.8 and above) at the top of the feed, displaying each dish's rating badge, preparation time and calorie count for quick inspiration.
 
-* Recipe Discovery List: Displays recipes in a grid (adapting across portrait and landscape orientations) with high-resolution dish photography, star ratings, prep duration and calorie tags.
+* Recipe Discovery List: Displays recipes in a grid with high-resolution dish photography, star ratings, prep duration and calorie tags, plus a **Love** icon button on each card to save recipes directly to your bookmarks.
 
 * Load More Feature: Browse recipes seamlessly with incremental **Load More** pagination and a quick scroll-to-top button when viewing longer recipe lists.
 
