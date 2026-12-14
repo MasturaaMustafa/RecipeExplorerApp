@@ -14,6 +14,8 @@ An Android recipe app built with Kotlin and Jetpack Compose that lets you search
 
 * Recipe Discovery List: Displays recipes in a grid (adapting across portrait and landscape orientations) with high-resolution dish photography, star ratings, prep duration and calorie tags.
 
+* Load More Feature: Browse recipes seamlessly with incremental **Load More** pagination and a quick scroll-to-top button when viewing longer recipe lists.
+
 * Scroll-to-Top Button: Includes a floating Arrow Up button on the right side that appears once more than 10 recipes are loaded so users can jump straight back to the top in a single tap.
 
 * Detailed Recipe Page: Tapping any recipe card opens a full recipe detail with complete ingredient lists, step-by-step cooking instructions, cooking/preparation time and calories count.
