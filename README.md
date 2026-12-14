@@ -1,6 +1,6 @@
 # Recipe Explorer App 🍳
 
-An Android recipe app built with Kotlin and Jetpack Compose that lets you search for recipes, filter by meal type or difficulty, view top-rated dishes, read cooking details, leave feedback and save favorite recipes.
+An Android recipe app built with Kotlin and Jetpack Compose that lets you search for recipes, filter by meal type or difficulty, view top-rated dishes, read cooking details, save favorite recipes and leave feedback.
 
 ## 🎯 Core Features
 
