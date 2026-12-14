@@ -102,4 +102,4 @@ An Android recipe app built with Kotlin and Jetpack Compose that lets you search
      
 9. Recipe Ratings & Comments:
    
-   * Users can rate and comment on each recipe directly from the recipe details screen.
+   * Users can view the recipes rating, rate and comment on each recipe directly from the recipe details.
