@@ -1,6 +1,6 @@
 # Recipe Explorer App 🍳
 
-An Android recipe discovery application built with Kotlin and Jetpack Compose, featuring meal category and difficulty level filtering, live searching recipes, top-rated picks recipes, recipe details with feedback submission and save recipes feature.
+An Android recipe app built with Kotlin and Jetpack Compose that lets you search for recipes, filter by meal type or difficulty, view top-rated dishes, read cooking details, leave feedback and save favorite recipes.
 
 ## 🎯 Core Features
 
@@ -16,9 +16,19 @@ An Android recipe discovery application built with Kotlin and Jetpack Compose, f
 
 * Scroll-to-Top Button: Includes a floating Arrow Up button on the right side that appears once more than 10 recipes are loaded so users can jump straight back to the top in a single tap.
 
-* Detailed Recipe Page: Tapping any recipe card opens a full breakdown view with complete ingredient lists, step-by-step cooking instructions and nutritional/preparation details.
+* Detailed Recipe Page: Tapping any recipe card opens a full recipe detail with complete ingredient lists, step-by-step cooking instructions, cooking/preparation time and calories count.
 
-* Bookmarks Page: Allows users to save and manage favorite recipes locally alongside offline fallback storage (Offline Mode) and local image caching so saved and cached recipes remain accessible without an active internet connection.
+* Bookmarks Page: Allows users to save and manage favorite recipes locally when offline and local image caching so saved and cached recipes remain accessible without an active internet connection.
+
+## 📱 App Screenshots
+
+| Onboarding / Landing | Home Feed | Search | Multi-Criteria Filter |
+| :---: | :---: | :---: | :---: |
+| ![Landing Page](screenshots/landing_page.png) | ![Home Feed](screenshots/home.png) | ![Search](screenshots/search.png) | ![Filter Tab](screenshots/filter_tab.png) |
+
+| Scroll-to-Top / Load More | Recipe Details | Bookmarks | Clear Bookmarks |
+| :---: | :---: | :---: | :---: |
+| ![Load More](screenshots/load_more.png) | ![Recipe Details](screenshots/recipe_details.png) | ![Bookmarks](screenshots/bookmarks.png) | ![Clear Bookmarks](screenshots/clear_bookmarks.png) |
 
 ## 🏗️ Architecture & Tech Stack
 
@@ -72,20 +82,24 @@ An Android recipe discovery application built with Kotlin and Jetpack Compose, f
 
 3. Allow Android Studio to complete the automatic Gradle Sync.
 
-4. Select your connected physical Android device from the target device dropdown in Android Studio's top toolbar and click Run 'app' ( ▶ or Shift + F10) to build, install and launch the app on the device.
+4. Select your connected physical Android device from the target device dropdown in Android Studio's top toolbar and click Run 'app' ( ▶ or Shift + F10) to install and launch the app on the device.
 
 5. Tap “Go to Home” button on the onboarding screen to browse the Recipe Explorer App.
 
-## Engineering & Product Assumptions
+## 📋 Engineering & Product Assumptions
 
-1. Data Cached:
+1. Network Caching:
 
-   * The app loads fresh recipes and images over the internet when online but if the connection drops, it switches to “Offline Mode” and shows cached recipes.
+   * Previously loaded recipes and dish images are cached locally (`OfflineRecipeStorage` and `ImageCache`) to reduce repeat network requests and speed up browsing. A clear error message with a retry option is only shown if the app is offline on the very first launch before any recipes have been cached.
 
-2. Bookmarks Data Storage:
+3. Bookmarks Data Storage:
 
    * Bookmarked recipes are stored directly on the phone using `FavoritesStorage` so saving or removing favorites feels instant and works without setting up a cloud database or backend.
 
-3. Adaptive Screen Orientations:
+4. Adaptive Screen Orientations:
 
    * Layouts are designed for mobile phone screens across both portrait and landscape orientations.
+     
+9. Recipe Ratings & Comments:
+   
+   * Users can rate and comment on each recipe directly from the recipe details screen.
