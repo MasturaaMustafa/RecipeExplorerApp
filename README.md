@@ -82,9 +82,9 @@ An Android recipe app built with Kotlin and Jetpack Compose that lets you search
 
 2. Launch Android Studio, select File > Open and choose the `RecipeExplorerApp` folder.
 
-3. Allow Android Studio to complete the automatic Gradle Sync.
+3. Allow Android Studio to complete the Gradle Build.
 
-4. Select your connected physical Android device from the target device dropdown in Android Studio's top toolbar and click Run 'app' ( ▶ or Shift + F10) to install and launch the app on the device.
+4. Select your connected physical Android device from the target device dropdown in Android Studio's top toolbar and click Run 'app' ( ▶ or Shift + F10) to build, install and launch the app on the device.
 
 5. Tap “Go to Home” button on the onboarding screen to browse the Recipe Explorer App.
 
